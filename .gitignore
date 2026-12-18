@@ -1,0 +1,25 @@
+# Virtual environments & local package cache
+.venv/
+pip-cache/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw, processed, and external/malicious OOD datasets (never commit)
+data/raw/*
+data/processed/*
+data/ood/*
+
+# Trained model binaries
+models/*
+*.joblib
+*.pkl
+
+# Secrets, local IDE, and OS files
+.env
+.streamlit/secrets.toml
+.vscode/
+Thumbs.db
+.DS_Store
