@@ -1,0 +1,128 @@
+{
+  "model_name": "HGB_lr05_iter250_l63_l2",
+  "model_family": "HistGBM",
+  "feature_track": "Track B (HOST_ONLY_FEATURES)",
+  "test_rows": 47075,
+  "test_phish_count": 20104,
+  "test_legit_count": 26971,
+  "url_overlap_with_train": 0,
+  "host_overlap_with_train": 0,
+  "locked_cv_threshold": 0.805454909570918,
+  "track_b_cv_metrics": {
+    "roc_auc": 0.844652,
+    "pr_auc": 0.861452,
+    "brier": 0.137213,
+    "log_loss": 0.422519,
+    "recall_at_1pct_fpr": 0.531113,
+    "actual_fpr": 0.009993,
+    "hard_phish_recall": 0.379242,
+    "fold_recall_mean": 0.531076,
+    "fold_recall_std": 0.015381,
+    "fold_threshold_mean": 0.80455,
+    "fold_threshold_std": 0.006797
+  },
+  "track_b_test_metrics": {
+    "threshold": 0.805454909570918,
+    "roc_auc": 0.8343165528130663,
+    "pr_auc": 0.8457330756314805,
+    "brier": 0.14897517518853698,
+    "log_loss": 0.45030946960364326,
+    "accuracy": 0.7773340414232608,
+    "precision": 0.9727790880503144,
+    "recall": 0.49238957421408674,
+    "f1": 0.6538309114927344,
+    "fpr": 0.010270290311816395,
+    "tn": 26694,
+    "fp": 277,
+    "fn": 10205,
+    "tp": 9899
+  },
+  "track_b_slices": {
+    "hard_bare_legit_fpr": {
+      "count": 26971,
+      "hit_count": 277,
+      "rate": 0.010270290311816395
+    },
+    "hard_bare_phish_recall": {
+      "count": 126,
+      "hit_count": 52,
+      "rate": 0.4126984126984127
+    },
+    "non_bare_phish_recall": {
+      "count": 19978,
+      "hit_count": 9847,
+      "rate": 0.4928921813995395
+    },
+    "cross_class_host_rows": {
+      "count": 26,
+      "accuracy": 0.46153846153846156
+    },
+    "phish_ipv4_recall": {
+      "count": 96,
+      "hit_count": 96,
+      "rate": 1.0
+    },
+    "phish_idn_punycode_recall": {
+      "count": 21,
+      "hit_count": 21,
+      "rate": 1.0
+    },
+    "phish_at_netloc_recall": {
+      "count": 2,
+      "hit_count": 2,
+      "rate": 1.0
+    }
+  },
+  "track_b_calibration_bins": [
+    {
+      "bucket": "0.0 - 0.2",
+      "count": 14802,
+      "mean_pred": 0.16769,
+      "actual_rate": 0.16714
+    },
+    {
+      "bucket": "0.2 - 0.4",
+      "count": 18227,
+      "mean_pred": 0.258213,
+      "actual_rate": 0.303067
+    },
+    {
+      "bucket": "0.4 - 0.6",
+      "count": 2485,
+      "mean_pred": 0.478143,
+      "actual_rate": 0.492958
+    },
+    {
+      "bucket": "0.6 - 0.8",
+      "count": 1311,
+      "mean_pred": 0.712455,
+      "actual_rate": 0.700992
+    },
+    {
+      "bucket": "0.8 - 1.0",
+      "count": 10250,
+      "mean_pred": 0.975093,
+      "actual_rate": 0.971902
+    }
+  ],
+  "track_a_reference_test_metrics": {
+    "threshold": 0.02709071734671042,
+    "roc_auc": 0.9982868476602693,
+    "pr_auc": 0.9986943808297699,
+    "brier": 0.002095284156487463,
+    "log_loss": 0.013304631224515692,
+    "accuracy": 0.9920339883165162,
+    "precision": 0.9853860158441176,
+    "recall": 0.9961201750895344,
+    "f1": 0.9907240210750241,
+    "fpr": 0.011011827518445738,
+    "tn": 26674,
+    "fp": 297,
+    "fn": 78,
+    "tp": 20026,
+    "hard_bare_phish_recall": 0.38095238095238093,
+    "hard_bare_phish_hits": 48,
+    "hard_bare_phish_total": 126
+  },
+  "contains_raw_urls": false
+}
