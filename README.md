@@ -34,6 +34,7 @@ See **[`MODEL_CARD.md`](MODEL_CARD.md)** for full calibration tables, diagnostic
 
 ```text
 phishing-url-detector/
+  app.py                        # Offline 3-tab Streamlit URL checker UI
   SCOPE.md                      # Project scope contract & target constraints
   DATA_PROVENANCE.md            # PhiUSIIL source metadata & SHA-256 checksum
   MODEL_CARD.md                 # Full evaluation, calibration & limitations audit
