@@ -1,0 +1,89 @@
+{
+  "model_name": "HGB_lr05_iter250_l63_l2",
+  "permutation_scoring": "roc_auc",
+  "permutation_repeats": 5,
+  "evaluated_on": "data/processed/test.csv (read-only)",
+  "permutation_importance": [
+    {
+      "feature": "host_length",
+      "importance_mean": 0.22365035470220973,
+      "importance_std": 0.0020666138862760726
+    },
+    {
+      "feature": "host_longest_label_len",
+      "importance_mean": 0.12218158689640904,
+      "importance_std": 0.0018410595048684317
+    },
+    {
+      "feature": "host_digit_ratio",
+      "importance_mean": 0.04527396454310186,
+      "importance_std": 0.0015018577665666505
+    },
+    {
+      "feature": "host_dot_count",
+      "importance_mean": 0.03177397078405377,
+      "importance_std": 0.0012645403742670984
+    },
+    {
+      "feature": "host_hyphen_count",
+      "importance_mean": 0.02261740266840968,
+      "importance_std": 0.001068100296761114
+    },
+    {
+      "feature": "host_entropy",
+      "importance_mean": 0.01777170821033216,
+      "importance_std": 0.0002870891698816611
+    },
+    {
+      "feature": "host_keyword_count",
+      "importance_mean": 0.0036865497883439733,
+      "importance_std": 0.00027488283837738146
+    },
+    {
+      "feature": "has_idn_or_punycode",
+      "importance_mean": 0.00012118364505318003,
+      "importance_std": 4.76372667102895e-05
+    },
+    {
+      "feature": "is_ipv4_host",
+      "importance_mean": 0.0,
+      "importance_std": 0.0
+    },
+    {
+      "feature": "has_at_netloc",
+      "importance_mean": 0.0,
+      "importance_std": 0.0
+    }
+  ],
+  "subdomain_cliff_audit": {
+    "docs_python_org_prob": 0.9046331546666133,
+    "en_wikipedia_org_prob": 0.19781244291867364,
+    "train_neighborhood_buckets": [
+      {
+        "bucket": "longest_label <= 6 (like docs.python.org)",
+        "count": 2110,
+        "phish_count": 1865,
+        "phish_rate": 0.8838862559241706
+      },
+      {
+        "bucket": "longest_label == 7",
+        "count": 1401,
+        "phish_count": 667,
+        "phish_rate": 0.4760885082084226
+      },
+      {
+        "bucket": "longest_label >= 8 (like en.wikipedia.org)",
+        "count": 4067,
+        "phish_count": 959,
+        "phish_rate": 0.23580034423407917
+      }
+    ]
+  },
+  "figures": [
+    "reports/figures/01_permutation_importance.png",
+    "reports/figures/02_roc_and_pr_curves.png",
+    "reports/figures/03_calibration_reliability.png",
+    "reports/figures/04_track_a_vs_b_reality.png"
+  ],
+  "contains_raw_urls": false
+}
