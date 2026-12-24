@@ -1,0 +1,53 @@
+{
+  "evaluated_utc": "2026-12-24T13:46:19.210606+00:00",
+  "model_name": "HGB_lr05_iter250_l63_l2",
+  "locked_cv_threshold_b": 0.805454909570918,
+  "locked_cv_threshold_a": 0.02709071734671042,
+  "sources": {
+    "openphish_url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
+    "openphish_sha256": "17bd9a8c7a3dd4de4509699badc49e6a98a7c19fd347aafc1d0e3a97aa0331d7",
+    "openphish_unique_urls": 300,
+    "tranco_url": "https://tranco-list.eu/top-1m.csv.zip",
+    "tranco_sha256": "3ce28f44dc1561fec71d03f20ac2acafa94128da542a32e37761a1b8db3152f4",
+    "tranco_sampled_domains": 3000,
+    "tranco_tier_sample_size": 1000,
+    "sampling_seed": 42
+  },
+  "track_b_ood_metrics": {
+    "openphish_recall_all": 0.8133333333333334,
+    "openphish_unseen_count": 295,
+    "openphish_recall_unseen": 0.8169491525423729,
+    "openphish_top10k_overlap_count": 213,
+    "openphish_recall_non_top10k": 0.40229885057471265,
+    "openphish_recall_on_top10k": 0.9812206572769953,
+    "tranco_fpr_all": 0.014666666666666666,
+    "tranco_unseen_count": 2731,
+    "tranco_fpr_unseen": 0.015745148297326986,
+    "tranco_tier_fpr": {
+      "1-10k": {
+        "count": 1000,
+        "fp_count": 7,
+        "fpr": 0.007
+      },
+      "10k-100k": {
+        "count": 1000,
+        "fp_count": 22,
+        "fpr": 0.022
+      },
+      "100k-1M": {
+        "count": 1000,
+        "fp_count": 15,
+        "fpr": 0.015
+      }
+    },
+    "combined_roc_auc": 0.9259383333333335,
+    "combined_pr_auc": 0.8417276743457174,
+    "path_invariance_verified": true
+  },
+  "track_a_ood_comparison": {
+    "openphish_recall_all": 1.0,
+    "tranco_bare_no_www_fpr": 1.0,
+    "tranco_deep_path_fpr": 1.0
+  },
+  "contains_raw_urls": false
+}
